@@ -21,9 +21,12 @@ export default function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>Book Reviews</h1>
-        <p className="sub">Community reviews — simple React front end demo</p>
-        <div className="meta">Overall average rating: <strong>{averageRating}</strong></div>
+        <img className="logo" src="https://www.holman.com/wp-content/themes/holman/assets/images/hlm.svg" alt="Holman logo" />
+        <div className="header-text">
+          <h1>Book Reviews</h1>
+          <p className="sub">Community reviews  simple React front end demo</p>
+          <div className="meta">Overall average rating: <strong>{averageRating}</strong></div>
+        </div>
       </header>
 
       <main className="container">
